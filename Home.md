@@ -1,6 +1,4 @@
-## Welcome to the CANmINnOUT wiki!
-
-Last edited 13/1/2024
+## Last edited 13/1/2024
 
 ### My Project overview
 
