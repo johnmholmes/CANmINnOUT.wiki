@@ -1,0 +1,9 @@
+## Welcome to the CANmINnOUT wiki!
+
+Last edited 13/1/2024
+
+### My Project overview
+
+- This fork is here so I can experiment with the Arduino Nano and small readily available can modules. This would not be possible with out the great work of the original sketch.
+
+- The sketch remains the copy write of the original creators and should if used give them the credit as required by the license granted.
