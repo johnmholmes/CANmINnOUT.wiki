@@ -8,4 +8,4 @@
 
 - The original documentation is excellent I will be just be showing some of the setup with FCU and JMRI, This is for my own benifit as I am just getting started with Arduino CBUS.
 
-- I have had the permission of the original GitHub repository to share this sketch through my public YouTube channel. "Model railway the easy way"
+- I have had the permission of the original GitHub repository owner to share this sketch through my public YouTube channel. "Model railway the easy way"
