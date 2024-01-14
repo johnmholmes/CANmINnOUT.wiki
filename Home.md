@@ -6,6 +6,8 @@
 
 - The sketch remains the copy write of the original creators and should if used give them the credit as required by the license granted.
 
-- The original documentation is excellent I will be just be showing some of the setup with FCU and JMRI, This is for my own benifit as I am just getting started with Arduino CBUS.
+- The original documentation is excellent I will be just be showing some of the setup with FCU and JMRI, This is for my own benefit as I am just getting started with Arduino CBUS.
 
 - I have had the permission of the original GitHub repository owner to share this sketch through my public YouTube channel. "Model railway the easy way"
+
+- sketch retains its original name. this may get changed in the near future.
