@@ -4,6 +4,8 @@
 
 - This fork is here so I can experiment with the Arduino Nano and small readily available can modules. This would not be possible with out the great work of the original sketch creators.
 
+- To help member of MERG who find it very difficult to solder up the various MERG kits. By offering them an affordable alternative to us CBUS.
+
 - The sketch remains the copy write of the original creators and should if used give them the credit as required by the license granted.
 
 - The original documentation is excellent I will be just be showing some of the setup with FCU and JMRI, This is for my own benefit as I am just getting started with Arduino CBUS.
