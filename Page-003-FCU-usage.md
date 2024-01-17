@@ -21,4 +21,26 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 
 ![Screenshot 2024-01-17 215831](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/618a9196-6eb5-4dd5-9f63-e1192c9e3c76)
 
+- Click the Ok button and you will see the module appear 
+
+![Screenshot 2024-01-17 221650](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/fa5f51f6-633a-4b76-8ffe-b520e455a9a2)
+
+- Next you need to go to the Nodes tab and scroll down to Read Prosperities
+- Next select the selected node there is a short cut you could use ALT + S
+
+![Screenshot 2024-01-17 221754](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/8b45331b-a720-4c23-916b-d22761f940e1)
+
+- Here you can see the properties of the node.
+- Click close
+- In the Nodes Tab and click on the read NVs or Alt + R
+- In the nodes Tab select update NVs...
+
+![Screenshot 2024-01-17 222451](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/a08f2c6c-da5d-4b3f-911e-ffb7fad76da5)
+
+- Choose what you want the 6 inputs Node Variables to use from the 5 possible choices. 0 is the default in generic mode of the FCU
+
+
+
+
+
 
