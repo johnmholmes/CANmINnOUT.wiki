@@ -14,5 +14,11 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 
 ![Screenshot 2024-01-17 215556](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/44fa9d35-25c6-4c8c-85cb-de01be62c48f)
 
-- You will then see a new window appear from the FCU programme'
+- You will then see a new window appear from the FCU programme.
+- Here you can see I have the Node Name as Node 1.
+- The Node Number is set as 256.
+- Node Type has picked up the Node Type from the 7 digit name given in the main sketch.
+
+![Screenshot 2024-01-17 215831](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/618a9196-6eb5-4dd5-9f63-e1192c9e3c76)
+
 
