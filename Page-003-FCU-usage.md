@@ -50,6 +50,8 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 
 ![Screenshot 2024-01-17 223207](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/6f99eb76-0e15-4992-8c0f-7dbf651e77e6)
 
+You are now ready to teach these events to other Nodes On your Bus.
+
 
 
 
