@@ -38,6 +38,20 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 ![Screenshot 2024-01-17 222451](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/a08f2c6c-da5d-4b3f-911e-ffb7fad76da5)
 
 - Choose what you want the 6 inputs Node Variables to use from the 5 possible choices. 0 is the default in generic mode of the FCU
+- I have set them all to 1 for this example.
+
+![Screenshot 2024-01-17 222845](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/989f22bd-f806-4418-94c5-24ab9baf3bb6)
+
+- Now you will see the Node Variables have been changed.
+
+![Screenshot 2024-01-17 223014](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/587a02ba-9b4c-4a73-b17a-00c19274ff97)
+
+- Now I have ground out the pins A0 to A5 to create some events.
+
+![Screenshot 2024-01-17 223207](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/6f99eb76-0e15-4992-8c0f-7dbf651e77e6)
+
+
+
 
 
 
