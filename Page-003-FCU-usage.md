@@ -36,6 +36,8 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 
 - Here you can see the properties of the node.
 - Click close
+
+### Stage 4
 - In the Nodes Tab and click on the read NVs or Alt + R
 - In the nodes Tab select update NVs...
 
