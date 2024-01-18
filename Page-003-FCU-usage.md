@@ -52,6 +52,8 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 
 ![Screenshot 2024-01-17 223014](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/587a02ba-9b4c-4a73-b17a-00c19274ff97)
 
+### Stage 5
+
 - Now I have ground out the pins A0 to A5 to create some events.
 
 ![Screenshot 2024-01-17 223207](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/6f99eb76-0e15-4992-8c0f-7dbf651e77e6)
