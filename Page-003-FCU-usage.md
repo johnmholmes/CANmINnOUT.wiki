@@ -23,6 +23,7 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 
 ![Screenshot 2024-01-17 215831](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/618a9196-6eb5-4dd5-9f63-e1192c9e3c76)
 
+### Stage 3
 - Click the Ok button and you will see the module appear 
 
 ![Screenshot 2024-01-17 221650](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/fa5f51f6-633a-4b76-8ffe-b520e455a9a2)
