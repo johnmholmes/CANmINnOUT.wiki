@@ -29,7 +29,7 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 
 ![Screenshot 2024-01-17 221650](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/fa5f51f6-633a-4b76-8ffe-b520e455a9a2)
 
-- Next you need to go to the Nodes tab and scroll down to Read Prosperities
+- Next you need to go to the Nodes tab and scroll down to Read Properities
 - Next select the selected node there is a short cut you could use ALT + S
 
 ![Screenshot 2024-01-17 221754](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/8b45331b-a720-4c23-916b-d22761f940e1)
