@@ -12,4 +12,10 @@
 
 - I have had the permission of the original GitHub repository owner to share this sketch through my public YouTube channel. "Model railway the easy way"
 
-- sketch retains its original name. this may get changed in the near future.
+- extra sketches being added to save people having to alter the sketch.
+
+- 6 in 6 out added
+
+- 12 in 0 out added
+
+
