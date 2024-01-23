@@ -27,6 +27,8 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 
 - Click the Ok button and you will see the module appear 
 
+- Click on the file tab and scroll down to save and click save.
+
 ### Stage 3
 
 ![Screenshot 2024-01-17 221650](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/fa5f51f6-633a-4b76-8ffe-b520e455a9a2)
@@ -59,6 +61,8 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 - Now I have ground out the pins A0 to A5 to create some events.
 
 ![Screenshot 2024-01-17 223207](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/6f99eb76-0e15-4992-8c0f-7dbf651e77e6)
+
+- Again click on save before exiting.
 
 You are now ready to teach these events to other Nodes On your Bus.
 
