@@ -5,6 +5,8 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 - You need a login and password to access the site.
 - Link to the page [here](https://merg.org.uk/merg_wiki/doku.php?id=cbus_flim:cbus_flim)
 
+- A short video is now available covering this [here,](https://youtu.be/73BnaEQI6RM)
+
 
 
 ### Stage 1
