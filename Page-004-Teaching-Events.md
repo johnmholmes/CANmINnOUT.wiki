@@ -8,6 +8,8 @@
 
 ![Screenshot 2024-01-24 100102](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/0c75a90b-082e-4a04-96f8-7eb65d19fa27)
 
+----
+
 ### Stage 2 Teach event 1
 
 - Select the producer module by highlighting it.
@@ -16,3 +18,5 @@
 - Drag and drop that event to the node you want to teach the event to.
 
 ![Screenshot 2024-01-24 122222](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/ce401858-0c4e-4236-b5ef-c91889454a17)
+
+----
