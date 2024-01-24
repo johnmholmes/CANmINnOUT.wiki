@@ -11,5 +11,6 @@
 ### Stage 2 Teach event 1
 
 - Select the producer module by highlighting it.
+- In the events associated window.
 - Select the event you want to use as the trigger.
 - Drag and drop that event to the node you want to teach the event to.
