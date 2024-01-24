@@ -1,4 +1,4 @@
-## Last edited 24/1/2024
+## Last updated 24/1/2024
 
 To be able to use the FCU you will need to join MERG. so you can get the program install files.
 - https://merg.org.uk/
