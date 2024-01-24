@@ -1,4 +1,4 @@
-## Last updated 14/1/2024
+## Last updated 14/1/24
 
 ### CAN6in6out
 
