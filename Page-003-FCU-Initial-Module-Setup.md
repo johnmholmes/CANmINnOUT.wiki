@@ -1,4 +1,4 @@
-## Last edited 23/1/2024
+## Last edited 24/1/2024
 
 To be able to use the FCU you will need to join MERG. so you can get the program install files.
 - https://merg.org.uk/
@@ -9,14 +9,14 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 
 
 
-### Stage 1
+### Stage 1 renegotiate
 
 - Start the FCU program and have the module connected via a usb lead.
 - To add the module to the FCU you will first need to use the Arduino Ide to send a message via the serial monitor. Type "r" in the message window and press enter on the computer keyboard. This is called "renegotiate"
 
 ![Screenshot 2024-01-17 215556](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/44fa9d35-25c6-4c8c-85cb-de01be62c48f)
 
-### Stage 2
+### Stage 2 Node setup FCU
 
 - You will then see a new window appear from the FCU programme.
 - Here you can see I have the Node Name as Node 1.
@@ -29,11 +29,11 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 
 - Click on the file tab and scroll down to save and click save.
 
-### Stage 3
+### Stage 3 Read properties
 
 ![Screenshot 2024-01-17 221650](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/fa5f51f6-633a-4b76-8ffe-b520e455a9a2)
 
-- Next you need to go to the Nodes tab and scroll down to Read Properities
+- Next you need to go to the Nodes tab and scroll down to Read Prosperities
 - Next select the selected node there is a short cut you could use ALT + S
 
 ![Screenshot 2024-01-17 221754](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/8b45331b-a720-4c23-916b-d22761f940e1)
@@ -41,7 +41,7 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 - Here you can see the properties of the node.
 - Click close
 
-### Stage 4
+### Stage 4 Node variables
 - In the Nodes Tab and click on the read NVs or Alt + R
 - In the nodes Tab select update NVs...
 
@@ -56,7 +56,7 @@ To be able to use the FCU you will need to join MERG. so you can get the program
 
 ![Screenshot 2024-01-17 223014](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/587a02ba-9b4c-4a73-b17a-00c19274ff97)
 
-### Stage 5
+### Stage 5 Test inputs
 
 - Now I have ground out the pins A0 to A5 to create some events.
 
