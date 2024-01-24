@@ -1,4 +1,4 @@
-## Last edited 14/1/2024
+## Last update 14/1/2024
 
 This will be the module I will be using at first for my journey into Cbus. I will be using the Arduino Ide and C++ for the programming of the modules
 
