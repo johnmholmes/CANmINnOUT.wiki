@@ -1,10 +1,10 @@
-## Last updated 24/1/24
+## Last updated 25/1/24
 
 ### My Project overview
 
 - This fork is here so I can experiment with the Arduino Nano and small readily available can modules. This would not be possible with out the great work of the original sketch creators.
 
-- To assist people who have difficulty with complicated documentation I create short videos to try to show the different steps required.
+- To assist people who have dyslexia and struggle with complicated documentation, I create short videos to try to show the different steps required.
 
 - To help member of MERG, who find it very difficult to solder up the various MERG kits. By offering them an affordable alternative to use CBUS.
 
