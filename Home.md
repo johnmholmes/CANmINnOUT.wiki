@@ -6,7 +6,7 @@
 
 - To assist people who have dyslexia and struggle with complicated documentation, I create short videos to try to show the different steps required.
 
-- To help member of MERG, who find it very difficult to solder up the various MERG kits. By offering them an affordable alternative to use CBUS.
+- To help member of MERG, who find it very difficult to solder up the various MERG kits. By offering them an affordable alternative to use CBUS. Which was Martins original way of doing things before the MERG kit 110 was produced.
 
 - The sketch remains the copy write of the original creators, and should if used give them the credit as required by the license granted.
 
