@@ -14,7 +14,9 @@
 
 - I have had the permission of the original GitHub repository owner to share this sketch through my public YouTube channel. "Model railway the easy way"
 
-- extra sketches being added to save people having to alter the sketch.
+- Extra sketches being added to save people having to alter the sketch.
+
+- I will be revisiting this project again due to my involvement with the Merseyside area group of MERG and will see how far I can take thisin the future.
 
 ### Extra sketches added
 
