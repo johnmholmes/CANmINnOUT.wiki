@@ -1,4 +1,12 @@
-## Last update 24/1/24
+## Last update 10/8/24
+
+### YouTube Video 
+
+The latest in the series of videos is now available walking through this process.
+
+https://youtu.be/875wmqbxqT8
+
+----
 
 ### Stage 1 Added 2nd module
 
