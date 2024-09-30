@@ -14,8 +14,3 @@ This will be the module I will be using at first for my journey into Cbus. I wil
 
 ![Screenshot 2024-01-14 204600](https://github.com/johnmholmes/CANmINnOUT/assets/60571002/442db2ef-0728-4a93-8b8d-ca362ac17d92)
 
-### Pi Pico
-- To be developed in the future.
-
-### Esp32
-- To Be developed in the future
